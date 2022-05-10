@@ -1,7 +1,7 @@
 if previously deployed to, might want to delete in home/site wwwroot and repository incase there's some permission issue or something 
 
 ### azure portal console:
-clone the repo
+* clone the repo and 
 cd into the repo
 ```
 zip ../deploy.zip -qr . -x ".git**" -x ".env*" -x ".vscode**" -x "node_modules**" -x "*.publishsettings" -x "storage/framework/cache/**" -x "storage/framework/sessions/**" -x "storage/framework/views/**" -x "storage/logs/**" 
