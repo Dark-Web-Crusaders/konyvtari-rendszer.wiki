@@ -1,3 +1,5 @@
+Deploying from zip, because I encountered this bug: https://github.com/microsoft/Oryx/issues/1100
+
 if previously deployed to, might want to delete in home/site wwwroot and repository incase there's some permission issue or something 
 
 ### azure portal console:
