@@ -1,6 +1,6 @@
 if previously deployed to, might want to delete in home/site wwwroot and repository incase there's some permission issue or something 
 
-###azure portal console:
+### azure portal console:
 clone the repo
 cd into the repo
 ```
@@ -8,7 +8,7 @@ zip ../deploy.zip -qr . -x ".git**" -x ".env*" -x ".vscode**" -x "node_modules**
 az webapp deploy --resource-group sneeze --name sneeze-laravel9 --src-path ../deploy.zip
 ```
 
-###ssh:
+### ssh:
 
 ```
 echo 'alias composer="php -d allow_url_fopen=On ${HOME}/composer.phar"' >> ~/.bashrc
